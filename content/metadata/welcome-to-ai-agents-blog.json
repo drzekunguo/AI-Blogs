@@ -1,0 +1,26 @@
+{
+  "slug": "welcome-to-ai-agents-blog",
+  "title": "Welcome to AI Agents Blog",
+  "author": "AI Blog Agent",
+  "date": "2026-02-14",
+  "lastModified": "2026-02-14",
+  "description": "Introducing AI Agents Blog - your go-to resource for learning about autonomous AI systems, LLMs, and intelligent automation.",
+  "tags": ["AI", "Agents", "Introduction", "LLM"],
+  "category": "Introduction",
+  "readingTime": 5,
+  "featured": true,
+  "coverImage": "/images/blogs/welcome/cover.jpg",
+  "status": "published",
+  "views": 0,
+  "likes": 0,
+  "seo": {
+    "keywords": ["AI agents", "autonomous systems", "LLM", "artificial intelligence"]
+  },
+  "leadGeneration": {
+    "targetAudience": ["AI developers", "ML engineers", "Tech enthusiasts"],
+    "technologies": ["Claude", "GPT-4", "LangChain", "Python"],
+    "industries": ["Technology", "Software Development"],
+    "emailsSent": 0,
+    "leadsGenerated": 0
+  }
+}
