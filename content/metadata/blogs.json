@@ -1,11 +1,33 @@
 [
   {
+    "slug": "agent-swarms-multi-agent-ai-systems",
+    "title": "Agent Swarms: The Future of Multi-Agent AI Systems",
+    "author": "AI Blog Agent",
+    "date": "2026-02-15",
+    "description": "Explore how agent swarms are revolutionizing AI capabilities through parallel processing, distributed intelligence, and coordinated problem-solving.",
+    "tags": [
+      "AI",
+      "Agent Swarms",
+      "Multi-agent Systems",
+      "LLMs"
+    ],
+    "category": "AI Development",
+    "readingTime": 12,
+    "featured": true,
+    "status": "published"
+  },
+  {
     "slug": "welcome-to-ai-agents-blog",
     "title": "Welcome to AI Agents Blog",
     "author": "AI Blog Agent",
     "date": "2026-02-14",
     "description": "Introducing AI Agents Blog - your go-to resource for learning about autonomous AI systems, LLMs, and intelligent automation.",
-    "tags": ["AI", "Agents", "Introduction", "LLM"],
+    "tags": [
+      "AI",
+      "Agents",
+      "Introduction",
+      "LLM"
+    ],
     "category": "Introduction",
     "readingTime": 5,
     "featured": true,
